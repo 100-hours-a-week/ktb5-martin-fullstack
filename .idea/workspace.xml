@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7e6798f4-e43c-4188-807c-4b9055ae96ac" name="변경" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.5248711025675532" />
+      <entry key="MS500" value="2.199919037191532" />
+      <entry key="S2" value="6.92305156299479" />
+      <entry key="S5" value="12.804527900001572" />
+      <entry key="S10" value="19.548396413251382" />
+      <entry key="S30" value="32.070033311168004" />
+      <entry key="S60" value="37.68649681680227" />
+      <entry key="M2" value="41.135110710290164" />
+      <entry key="M5" value="43.785192701096314" />
+      <entry key="M10" value="45.45503883162288" />
+      <entry key="M15" value="47.65050551142881" />
+      <entry key="M30" value="60.598099529509106" />
+      <entry key="H1" value="89.54807840193968" />
+      <entry key="H2" value="123.8960871832731" />
+      <entry key="H4" value="151.41725847890652" />
+      <entry key="D1" value="182.61004249400065" />
+      <entry key="W1" value="188.91774530242253" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.819453603697885E-164" />
+      <entry key="S30" value="5.461713308487789E-55" />
+      <entry key="S60" value="1.3430875059901662E-27" />
+      <entry key="M2" value="1.0312371480365859E-13" />
+      <entry key="M5" value="4.527385435257667E-5" />
+      <entry key="M10" value="0.04044907507432173" />
+      <entry key="M15" value="0.4008164076686735" />
+      <entry key="M30" value="4.119351440522646" />
+      <entry key="H1" value="13.666110256354777" />
+      <entry key="H2" value="25.35602471753037" />
+      <entry key="H4" value="34.78244147705567" />
+      <entry key="D1" value="45.47015081346421" />
+      <entry key="W1" value="47.629580583471025" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4592766779363064" />
+      <entry key="MS500" value="2.1813188189843857" />
+      <entry key="S2" value="6.91071450675153" />
+      <entry key="S5" value="12.794835987878056" />
+      <entry key="S10" value="19.539546322323055" />
+      <entry key="S30" value="32.06425861788443" />
+      <entry key="S60" value="37.68295143107439" />
+      <entry key="M2" value="41.13303416118158" />
+      <entry key="M5" value="43.78392067008068" />
+      <entry key="M10" value="45.4942696092631" />
+      <entry key="M15" value="48.049585549193914" />
+      <entry key="M30" value="64.71329100719063" />
+      <entry key="H1" value="103.20821290833193" />
+      <entry key="H2" value="149.24676310342437" />
+      <entry key="H4" value="186.1960713958134" />
+      <entry key="D1" value="228.07940750585507" />
+      <entry key="W1" value="236.54720838861024" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3OHXxJ4VTPWCvrBZrQlVmHs4KLX" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.kakao_practice1 [:org.example.Main.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/Users/dong/IdeaProjects/kakao_practice1/src/main/java/org/example/Main.java"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.Main" />
+      <module name="kakao_practice1.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="애플리케이션.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="디폴트 작업">
+      <changelist id="7e6798f4-e43c-4188-807c-4b9055ae96ac" name="변경" comment="" />
+      <created>1798801711456</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798801711456</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
