@@ -3,7 +3,7 @@
 package org.example;
 
 public class YouthSavingsAccount extends SavingsAccount {
-    double bonusRate = 0.02;   // 우대 금리 2%
+    private double bonusRate = 0.02;   // 우대 금리 2%
 
     YouthSavingsAccount(String owner) {
         super(owner);
@@ -12,6 +12,6 @@ public class YouthSavingsAccount extends SavingsAccount {
 
     @Override
     int calculateInterest() {
-        return super.calculateInterest() + (int) (balance * bonusRate);
+        return super.calculateInterest() + (int) (getBalance() * bonusRate);
     }
 }

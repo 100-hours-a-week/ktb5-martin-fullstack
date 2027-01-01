@@ -52,7 +52,7 @@ public class Main {
                     account.deposit(scanner.nextInt());
                 }
                 else if (menu == 2) {
-                    if (account.balance == 0) {
+                    if (account.getBalance() == 0) {
                         System.out.println("출금할 금액이 없습니다.");
                     }
                     else {

@@ -3,7 +3,7 @@
 package org.example;
 
 public class CheckingAccount extends Account {
-    int limit = 1000000;   // 1회 출금 한도 설정
+    private int limit = 1000000;   // 1회 출금 한도 설정
 
     CheckingAccount(String owner) {
         super(owner);

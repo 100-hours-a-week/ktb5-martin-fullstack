@@ -3,13 +3,18 @@
 package org.example;
 
 public class Account {
-    String owner; //예금주
-    int balance; //잔액
-    String type; //계좌 종류
+    private String owner; //예금주
+    private int balance; //잔액
+    protected String type; //계좌 종류
 
     Account(String owner){
         this.owner = owner;
         this.balance = 0;
+    }
+
+    //잔액 읽기
+    int getBalance() {
+        return balance;
     }
 
     //입금하는 함수

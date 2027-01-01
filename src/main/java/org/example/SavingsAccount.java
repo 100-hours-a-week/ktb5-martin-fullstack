@@ -3,7 +3,7 @@
 package org.example;
 
 public class SavingsAccount extends Account {
-    double interestRate = 0.03;   // 금리 3%
+    private double interestRate = 0.03;   // 금리 3%
 
     SavingsAccount(String owner) {
         super(owner);
@@ -12,6 +12,6 @@ public class SavingsAccount extends Account {
 
     @Override
     int calculateInterest() {
-        return (int) (balance * interestRate);
+        return (int) (getBalance() * interestRate);
     }
 }
