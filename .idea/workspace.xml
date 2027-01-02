@@ -5,12 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7e6798f4-e43c-4188-807c-4b9055ae96ac" name="변경" comment="">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Account.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Account.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/CheckingAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/CheckingAccount.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/SavingsAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/SavingsAccount.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/YouthSavingsAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/YouthSavingsAccount.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,102 +29,106 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "ecokdh"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ecokdh&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/100-hours-a-week/ktb5-martin-fullstack.git",
-    "accountId": "76c49165-08ca-438b-b205-d206710b593f"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/100-hours-a-week/ktb5-martin-fullstack.git&quot;,
+    &quot;accountId&quot;: &quot;76c49165-08ca-438b-b205-d206710b593f&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.9069515833308597E-285" />
-      <entry key="MS500" value="1.237908170000421E-57" />
-      <entry key="S2" value="6.1547253364855645E-15" />
-      <entry key="S5" value="2.5903853469837074E-6" />
-      <entry key="S10" value="0.002259355499622161" />
-      <entry key="S30" value="0.2952415522970618" />
-      <entry key="S60" value="1.2747470909605558" />
-      <entry key="M2" value="4.860228561752665" />
-      <entry key="M5" value="27.12212147371824" />
-      <entry key="M10" value="59.18432001777758" />
-      <entry key="M15" value="79.03083216278914" />
-      <entry key="M30" value="114.02848993115344" />
-      <entry key="H1" value="156.32810092284546" />
-      <entry key="H2" value="200.23388368287374" />
-      <entry key="H4" value="234.6763127471812" />
-      <entry key="D1" value="273.71991033279176" />
-      <entry key="W1" value="281.64000694088963" />
+      <entry key="MS100" value="1.0285233437556616" />
+      <entry key="MS500" value="1.8426366949214108" />
+      <entry key="S2" value="3.6323196456368385" />
+      <entry key="S5" value="6.316723566611206" />
+      <entry key="S10" value="10.826676873806464" />
+      <entry key="S30" value="28.360626285447786" />
+      <entry key="S60" value="49.50026689463235" />
+      <entry key="M2" value="79.18015622356205" />
+      <entry key="M5" value="127.84550005380397" />
+      <entry key="M10" value="174.34692830892868" />
+      <entry key="M15" value="205.3479820247245" />
+      <entry key="M30" value="260.3518857532949" />
+      <entry key="H1" value="318.56714116238305" />
+      <entry key="H2" value="374.3737153502758" />
+      <entry key="H4" value="417.1965636552356" />
+      <entry key="D1" value="465.51388831335623" />
+      <entry key="W1" value="475.31636869912097" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000036851704952" />
-      <entry key="S5" value="1.009037053366793" />
-      <entry key="S10" value="1.159682947263884" />
-      <entry key="S30" value="2.8357516785686707" />
-      <entry key="S60" value="5.153105668401461" />
-      <entry key="M2" value="7.609006561521231" />
-      <entry key="M5" value="9.921251154908699" />
-      <entry key="M10" value="10.910132626993075" />
-      <entry key="M15" value="11.441689638462726" />
-      <entry key="M30" value="14.470345214943324" />
-      <entry key="H1" value="23.180505484681177" />
-      <entry key="H2" value="35.034885357800086" />
-      <entry key="H4" value="45.17337323750486" />
-      <entry key="D1" value="57.11551431093928" />
-      <entry key="W1" value="59.57639690354859" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="9.319815935029995E-128" />
+      <entry key="S5" value="1.554781657378381E-51" />
+      <entry key="S10" value="4.5521903940411063E-26" />
+      <entry key="S30" value="9.637445019706397E-9" />
+      <entry key="S60" value="3.004110518458999E-4" />
+      <entry key="M2" value="0.058096689720874055" />
+      <entry key="M5" value="1.4115485344009695" />
+      <entry key="M10" value="4.1152357128761095" />
+      <entry key="M15" value="5.973102310734833" />
+      <entry key="M30" value="10.45523472411511" />
+      <entry key="H1" value="19.703816295079967" />
+      <entry key="H2" value="32.300885220728084" />
+      <entry key="H4" value="43.37498961428429" />
+      <entry key="D1" value="56.73010257799196" />
+      <entry key="W1" value="59.51879903061825" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.006129563264818364" />
-      <entry key="MS500" value="0.36098229888062405" />
-      <entry key="S2" value="0.7751273032789145" />
-      <entry key="S5" value="0.9112491701836788" />
-      <entry key="S10" value="1.1039948051634314" />
-      <entry key="S30" value="3.074924879788095" />
-      <entry key="S60" value="6.367740282141126" />
-      <entry key="M2" value="12.419202831094534" />
-      <entry key="M5" value="37.01321528063995" />
-      <entry key="M10" value="70.07593268830803" />
-      <entry key="M15" value="90.45867951781642" />
-      <entry key="M30" value="128.48889355379447" />
-      <entry key="H1" value="179.4999434160354" />
-      <entry key="H2" value="235.26200176197614" />
-      <entry key="H4" value="279.8452652807102" />
-      <entry key="D1" value="330.8344840975595" />
-      <entry key="W1" value="341.2162634745331" />
+      <entry key="MS100" value="0.9937922800048741" />
+      <entry key="MS500" value="1.8310497660717606" />
+      <entry key="S2" value="3.6234854399486527" />
+      <entry key="S5" value="6.309538145354132" />
+      <entry key="S10" value="10.820991428490096" />
+      <entry key="S30" value="28.356461372173225" />
+      <entry key="S60" value="49.49690646281912" />
+      <entry key="M2" value="79.23425781622332" />
+      <entry key="M5" value="129.24986275047684" />
+      <entry key="M10" value="178.453250595778" />
+      <entry key="M15" value="211.3124354939868" />
+      <entry key="M30" value="270.7991478049934" />
+      <entry key="H1" value="338.2631773417445" />
+      <entry key="H2" value="406.6681474851702" />
+      <entry key="H4" value="460.5672001474925" />
+      <entry key="D1" value="522.2430384179647" />
+      <entry key="W1" value="534.8350248798971" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3OHXxJ4VTPWCvrBZrQlVmHs4KLX" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.kakao_practice1 [:org.example.Main.main()].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "/Users/dong/IdeaProjects/kakao_practice1/src/main/java/org/example/Main.java"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.kakao_practice1 [:org.example.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/Users/dong/IdeaProjects/kakao_practice1/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;모듈&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.Main" />
